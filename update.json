@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.2.1",
-  "notes": "修复更新检查地址为 Heart-toolbox-release；启动自动检查/版本号点击检查均可连通 GitHub Pages。",
-  "apk": "toolbox-v0.2.1.apk",
-  "publishedAt": "2026-12-17T14:44:37+08:00"
+  "versionCode": 4,
+  "versionName": "0.3.0",
+  "notes": "底部新增 工具 / 文件 / 游戏 三栏导航；「文件」支持查看本机数据、整包导出与恢复备份、列出已导出文件；「游戏」新增扫雷（8×8 · 10 雷 · 首击安全 · 标旗 · 最佳用时）。",
+  "apk": "toolbox-v0.3.0.apk",
+  "publishedAt": "2026-12-17T14:53:48+08:00"
 }
