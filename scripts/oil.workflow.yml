@@ -40,3 +40,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore(oil): 更新全国成品油零售价 $(TZ=Asia/Shanghai date +%F)"
           git push
+
+# 注：每天运行两次；也可以在 Actions 页点「Run workflow」手动触发
