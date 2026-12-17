@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "notes": "新增自动检查更新：启动时读取 GitHub Pages 上的 update.json，发现新版本会弹窗提示并可一键去下载；首页底部版本号可点击手动检查。",
+  "apk": "toolbox-v0.2.0.apk",
+  "publishedAt": "2026-12-17T14:12:53+08:00"
+}
