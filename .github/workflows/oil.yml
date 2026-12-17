@@ -1,0 +1,42 @@
+name: Update oil prices
+
+# 全国各省成品油零售价由发改委按 10 个工作日调价，一天抓两次足够
+# 北京时间 09:17 / 17:17（cron 用 UTC）
+on:
+  schedule:
+    - cron: '17 1 * * *'
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/fetch_oil.py'
+      - '.github/workflows/oil.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-oil
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch oil prices
+        run: python3 scripts/fetch_oil.py
+
+      - name: Commit oil.json if changed
+        run: |
+          git add oil.json
+          if git diff --cached --quiet; then
+            echo "oil.json 无变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(oil): 更新全国成品油零售价 $(TZ=Asia/Shanghai date +%F)"
+          git push
