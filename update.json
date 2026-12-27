@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "0.9.15",
-  "notes": "下拉选项在按钮旁紧凑展开，再点原按钮即可收起，长列表在菜单内滚动。提示词本分类按钮固定宽度，切换分类时搜索框保持原位。",
-  "apk": "toolbox-v0.9.15.apk",
-  "publishedAt": "2026-12-27T14:37:46+08:00"
+  "versionCode": 29,
+  "versionName": "0.9.16",
+  "notes": "新增 VPN 节点管理、订阅与扫码导入、实时用量和 TCP 延迟排序。连接内核待接入。",
+  "apk": "toolbox-v0.9.16.apk",
+  "publishedAt": "2026-12-28T00:04:32+08:00"
 }
